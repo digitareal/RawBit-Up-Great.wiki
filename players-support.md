@@ -1,4 +1,4 @@
-# RawBit-Up-Great
+## Gameplay manual
 This page describes the gameplay of the video game
 
 Intro shows the main UI controls and 
